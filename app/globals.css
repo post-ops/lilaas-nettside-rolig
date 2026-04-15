@@ -477,6 +477,14 @@ footer a:hover::after {
   animation: menuDrop 220ms ease both;
 }
 
+/* Rolig mode: fully static, no motion effects. */
+*,
+*::before,
+*::after {
+  animation: none !important;
+  transition: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
